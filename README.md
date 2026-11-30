@@ -121,7 +121,7 @@ https://github.com/danieldilorenzo/danieldilorenzo/blob/main/stardew%20mods.md
 
 <br>
 
-### 👩🏻‍💻 **Carrier Goals** 📈
+### 👩🏻‍💻 **Carrer Goals** 📈
 
 
 ![QA](https://img.shields.io/badge/QA_Automation-2EA44F?style=for-the-badge&logo=testinglibrary&logoColor=white)
