@@ -2,10 +2,15 @@
 
 Repositório criado para voltar para a carreira de QA, focando retomar os conhecimentos, me modernizar e conseguir melhores oportunidades profissionais
 
+<br>
+
 # ⚒️ Tecnologias utilizadas
 
 - Python 3.14+
 - Robot Framework
+
+<br>
+
 
 # 🚀 Como configurar e rodar localmente
 
@@ -43,7 +48,9 @@ Para rodar apenas os testes de interface (UI):
 robot -d results tests/ui/
 ```
 
-📊 Relatórios de Execução
+<br>
+
+# 📊 Relatórios de Execução
 
 Após cada execução, o Robot Framework gera automaticamente os seguintes arquivos dentro da pasta results/ (ignorada no versionamento):
 
@@ -51,7 +58,9 @@ log.html: detalhamento passo a passo da execução e evidências de erro.
 
 report.html: resumo executivo com métricas de aprovação e falha.
 
-🌐 Sites para teste
+<br>
+
+# 🌐 Sites para teste
 
 [Sauce Demo](https://saucedemo.com)
 
