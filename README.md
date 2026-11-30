@@ -148,6 +148,11 @@ _[See more details here](https://github.com/danieldilorenzo/danieldilorenzo/blob
 
 ### :books: **What do I study**
 
+![QA](https://img.shields.io/badge/QA_Automation-2EA44F?style=for-the-badge&logo=testinglibrary&logoColor=white)
+
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
+
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 <!--
 
 [![HTML5 Badge](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)](https://www.origamid.com/curso/html-e-css-para-iniciantes)
@@ -183,6 +188,8 @@ _[See more details here](https://github.com/danieldilorenzo/danieldilorenzo/blob
 [![Python Badge](https://img.shields.io/badge/Python%20-100%20days%20of%20code%20in%20Python-14354C?style=flat-square&logo=python&logoColor=white)](https://github.com/danieldilorenzo/100-days-of-code-Python)
 [![Steam_Badge](https://img.shields.io/badge/Steam%20-%20Como%20configuro%20meus%20mods%20no%20Stardew%20Valley-%23000000.svg?style=flat-square&logo=steam&logoColor=white&link=https://github.com/danieldilorenzo/danieldilorenzo/blob/main/stardew%20mods.md)](https://github.com/danieldilorenzo/danieldilorenzo/blob/main/stardew%20mods.md)
 -->
+[![QA](https://img.shields.io/badge/QA_Automation-2EA44F?style=for-the-badge&logo=testinglibrary&logoColor=white&link=https://github.com/danieldilorenzo/QA)](https://github.com/danieldilorenzo/QA)
+
 
 [![Working projects](https://img.shields.io/badge/Linux-How%20I%20install%20Linux-1793D1?style=for-the-badge&logo=linux&logoColor=white&link=https://github.com/danieldilorenzo/install_linux)](https://github.com/danieldilorenzo/install_linux)
 
