@@ -188,8 +188,7 @@ _[See more details here](https://github.com/danieldilorenzo/danieldilorenzo/blob
 [![Python Badge](https://img.shields.io/badge/Python%20-100%20days%20of%20code%20in%20Python-14354C?style=flat-square&logo=python&logoColor=white)](https://github.com/danieldilorenzo/100-days-of-code-Python)
 [![Steam_Badge](https://img.shields.io/badge/Steam%20-%20Como%20configuro%20meus%20mods%20no%20Stardew%20Valley-%23000000.svg?style=flat-square&logo=steam&logoColor=white&link=https://github.com/danieldilorenzo/danieldilorenzo/blob/main/stardew%20mods.md)](https://github.com/danieldilorenzo/danieldilorenzo/blob/main/stardew%20mods.md)
 -->
-[![QA](https://img.shields.io/badge/QA_Automation-2EA44F?style=for-the-badge&logo=testinglibrary&logoColor=white&link=https://github.com/danieldilorenzo/QA)](https://github.com/danieldilorenzo/QA)
-
+[![QA Badge](https://img.shields.io/badge/QA-Robot%20Framework%20%26%20Cypress-2EA44F?style=for-the-badge&logo=testinglibrary&logoColor=white)](https://github.com/danieldilorenzo/danieldilorenzo/tree/main/QA)
 
 [![Working projects](https://img.shields.io/badge/Linux-How%20I%20install%20Linux-1793D1?style=for-the-badge&logo=linux&logoColor=white&link=https://github.com/danieldilorenzo/install_linux)](https://github.com/danieldilorenzo/install_linux)
 
