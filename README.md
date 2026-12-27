@@ -52,7 +52,7 @@ A father to Nutella and Laka, while always working on developing my skills to, h
 
 [![Steam Badge](https://img.shields.io/badge/Daniel%20Di%20Lorenzo%20on%20Steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white&link=https://steamcommunity.com/profiles/76561198144395953/)](https://steamcommunity.com/profiles/76561198144395953/)
 
-
+[![Steam Badge](https://img.shields.io/badge/Daniel%20Di%20Lorenzo%20on%20Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198144395953/)
 <br>
 
 ### ⭐ **Favorite Games**
